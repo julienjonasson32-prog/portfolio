@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Julien Jonasson - Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom configuration for Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // NEW COLOR PALETTE
+                        'primary-accent': '#f49842', // Orange for CTA
+                        'primary-dark': '#2C563C',   // Dark Green (previously footer, now unused)
+                        'secondary-dark': '#305570', // Darker Slate Blue (Used for HERO background, Body Text/Card Headings, and FOOTER)
+                        'primary-light': '#C0CAC3',  // Body background color
+                        'card-soft-gray': '#f7f7f7', // New soft gray for cards
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Use Inter font and set body background -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Sidans standardbakgrundsfärg är New Light Gray/Green (#C0CAC3) */
+            background-color: #C0CAC3; 
+        }
+
+        /* Ny CSS-klass för det minimalistiska randiga mönstret */
+        .subtle-stripes-pattern {
+            background-color: #305570; /* Huvudfärgen är den NYA mörkare Slate Blue */
+            /* Skapar ett tätt, subtilt randmönster (smalare ränder) */
+            background-image: linear-gradient(
+                45deg,
+                rgba(0, 0, 0, 0.1) 12.5%, /* Mjukare och smalare linje */
+                transparent 12.5%, 
+                transparent 50%, 
+                rgba(0, 0, 0, 0.1) 50%, 
+                rgba(0, 0, 0, 0.1) 62.5%, 
+                transparent 62.5%, 
+                transparent 100%
+            );
+            background-size: 16px 16px; /* Tätare mönster för smalare linjer */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section: Uppdaterad med den nya klassen för mönster och positionering för ikonen -->
+    <section 
+        class="hero min-h-screen subtle-stripes-pattern text-white flex items-center justify-center p-4 relative"
+    >
+        <!-- LinkedIn Icon i övre högra hörnet -->
+        <a href="https://www.linkedin.com/in/julien-jonasson-0ba123339/" target="_blank" class="absolute top-4 right-4 p-3 rounded-full transition duration-300 transform hover:scale-110 focus:outline-none focus:ring-2 focus:ring-primary-accent">
+            <!-- LinkedIn SVG Icon (White color) -->
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.541-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.723 7 2.479v6.756z"/>
+            </svg>
+        </a>
+
+        <!-- Content Container -->
+        <div class="max-w-4xl w-full text-center space-y-8 py-16 p-8">
+            
+            <!-- Main Text -->
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight">
+                Julien Jonasson
+            </h1>
+            <p class="text-xl sm:text-2xl text-gray-200 max-w-2xl mx-auto">
+                Product Designer & Developer. Crafting user-centric digital experiences.
+            </p>
+            
+            <!-- Call to Action Button: Orange accent -->
+            <a id="cta-button" href="#case-studies" class="inline-block px-10 py-4 text-lg font-semibold bg-primary-accent hover:bg-orange-600 text-white rounded-full shadow-lg transition duration-300 transform hover:shadow-xl hover:-translate-y-1 focus:outline-none focus:ring-4 focus:ring-primary-accent focus:ring-opacity-50">
+                View Case Studies
+            </a>
+            
+        </div>
+    </section>
+
+    <!-- Case Studies Placeholder Section (Target for CTA) -->
+    <section id="case-studies" class="py-20 md:py-32 p-4"> 
+        <div class="max-w-6xl mx-auto text-center">
+            <!-- Rubriktextfärgen är secondary-dark (mörkare blå) -->
+            <h2 class="text-4xl font-bold text-secondary-dark mb-4">
+                Selected Case Studies
+            </h2>
+            <!-- Underrubriktextfärgen är secondary-dark (mörkare blå) -->
+            <p class="text-xl text-secondary-dark mb-12">
+                A showcase of design thinking, challenges, and measurable results.
+            </p>
+
+            <!-- Example Grid for Case Studies -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- FIRST CASE STUDY: Steam Wrecked -->
+                <!-- Kortbakgrund är den nya ljusgråa färgen -->
+                <div class="bg-card-soft-gray p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-200 text-left">
+                    <h3 class="text-2xl font-semibold text-secondary-dark mb-3">Steam Wrecked</h3>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mt-4 mb-1">Timeframe:</h4>
+                    <p class="text-gray-600 mb-4 text-sm">May 19th - June 2nd (2 Weeks)</p>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mb-1">Background & Process:</h4>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm pl-4 mb-4">
+                        <li>**Week 1:** Mind mapping, brainstorming, user research, project manager recap meetings.</li>
+                        <li>**Week 2:** Low, mid & high fidelity prototype, handover to frontend.</li>
+                        <li>Voluntary project, cooperation with game artists and frontend students.</li>
+                    </ul>
+                    
+                    <!-- RESULT SECTION -->
+                    <h4 class="text-lg font-medium text-gray-700 mb-1">Result:</h4>
+                    <!-- Link colors använder Slate Blue (secondary-dark) och Dark Green (primary-dark) för hover. -->
+                    <a href="https://www.figma.com/proto/EqRHhBxWxf1i3Ib4q5dkRP/Steamwrecked--gameproject-UX?node-id=330-2199&t=o580Kixyp3gImNua-1&scaling=scale-down-width&content-scaling=fixed&page-id=195%3A262" target="_blank" class="text-secondary-dark hover:text-primary-dark font-medium transition duration-300 text-sm block mb-4">
+                        View Figma Prototype &rarr;
+                    </a>
+
+                    <a href="https://www.behance.net/gallery/235541713/Steam-Wrecked-case-study" target="_blank" class="text-secondary-dark hover:text-primary-dark font-medium transition duration-300">Read Full Case Study &rarr;</a>
+                </div>
+
+                <!-- SECOND CASE STUDY: AcadeMedia -->
+                <!-- Kortbakgrund är den nya ljusgråa färgen -->
+                <div class="bg-card-soft-gray p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-200 text-left">
+                    <h3 class="text-2xl font-semibold text-secondary-dark mb-3">AcadeMedia</h3>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mt-4 mb-1">Customer & Problem:</h4>
+                    <p class="text-gray-600 mb-4 text-sm">
+                        Customer: AcadeMedia. Problem: Digitalize their physical conversation cards.
+                    </p>
+
+                    <h4 class="text-lg font-medium text-gray-700 mt-4 mb-1">Timeframe:</h4>
+                    <p class="text-gray-600 mb-4 text-sm">June 2nd - June 27th (4 Weeks)</p>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mb-1">Process:</h4>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm pl-4 mb-4">
+                        <li>**Week 1:** Brainstorm & user research.</li>
+                        <li>**Week 2:** Low fidelity & brainstorming.</li>
+                        <li>**Week 3:** User testing & Prototyping (High fidelity).</li>
+                        <li>**Week 4:** Iterate & prototyping.</li>
+                    </ul>
+
+                    <!-- RESULT SECTION -->
+                    <h4 class="text-lg font-medium text-gray-700 mb-1">Result:</h4>
+                    <!-- Link colors använder Slate Blue och Dark Green för hover -->
+                    <a href="https://www.figma.com/proto/AHKGD2zR4Zr7bs1g1XvZRO/Projekt_2?node-id=117-154&t=hpAsi0MBEuFUdop2-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=68%3A2" target="_blank" class="text-secondary-dark hover:text-primary-dark font-medium transition duration-300 text-sm block mb-4">
+                        View Figma Prototype &rarr;
+                    </a>
+
+                    <a href="https://www.behance.net/gallery/235541573/AcadeMedia-case-study" target="_blank" class="text-secondary-dark hover:text-primary-dark font-medium transition duration-300">Read Full Case Study &rarr;</a>
+                </div>
+
+                <!-- THIRD CASE STUDY: Alfred Nobel Björkborn (New Content Added) -->
+                <!-- Kortbakgrund är den nya ljusgråa färgen -->
+                <div class="bg-card-soft-gray p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 border border-gray-200 text-left">
+                    <h3 class="text-2xl font-semibold text-secondary-dark mb-3">Alfred Nobel Björkborn</h3>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mt-4 mb-1">Timeframe:</h4>
+                    <p class="text-gray-600 mb-4 text-sm">Feb 17th - March 7th (3 Weeks)</p>
+                    
+                    <h4 class="text-lg font-medium text-gray-700 mt-4 mb-1">Customer & Problem:</h4>
+                    <p class="text-gray-600 mb-2 text-sm">
+                        Customer: Alfred Nobel Björkborn (Museum). Problem: How to attract youth to the museum?
+                    </p>
+                    <p class="text-gray-600 mb-4 text-sm">
+                        Budget: approximately 30k SEK.
+                    </p>
+
+                    <h4 class="text-lg font-medium text-gray-700 mb-1">Solution & Results:</h4>
+                    <ul class="list-disc list-inside text-gray-600 space-y-1 text-sm pl-4 mb-4">
+                        <li>**Solution:** Real-life interactive digital quiz stationed throughout the museum.</li>
+                        <li>Features include questions appearing in certain places, prizes, leaderboards, and a photowall.</li>
+                        <li>Requires social media/marketing budget and resources.</li>
+                    </ul>
+
+                    <a href="https://www.behance.net/gallery/235541633/Alfred-Nobels-Bjoerkborn-case-study" target="_blank" class="text-secondary-dark hover:text-primary-dark font-medium transition duration-300">Read Full Case Study &rarr;</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: Ställs in på NY Mörkare Blå (secondary-dark) -->
+    <footer class="bg-secondary-dark text-white p-6 text-center">
+        <p class="text-sm">&copy; 2024 Julien Jonasson. Built with passion and code.</p>
+    </footer>
+
+    <!-- Back to Top Button (Dold som standard) -->
+    <!-- Justerat till bottom-4 right-4 för att vara närmare kanten -->
+    <button id="backToTopBtn" class="fixed bottom-4 right-4 p-4 rounded-full bg-primary-accent text-white shadow-xl transition-all duration-300 ease-in-out opacity-0 translate-y-4 hover:bg-orange-600 focus:outline-none focus:ring-4 focus:ring-primary-accent focus:ring-opacity-70">
+        <!-- Up Arrow SVG Icon -->
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+    </button>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const ctaButton = document.getElementById('cta-button');
+            const backToTopBtn = document.getElementById('backToTopBtn');
+            const caseStudiesSection = document.getElementById('case-studies');
+
+            // JavaScript för smidig rullning när CTA-knappen klickas
+            if (ctaButton && caseStudiesSection) {
+                ctaButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    caseStudiesSection.scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+
+            // Visa/Dölj "Tillbaka till toppen"-knappen baserat på skrollposition
+            const toggleVisibility = () => {
+                // Skrolla ner minst 300 pixlar för att visa knappen
+                if (window.scrollY > 300) {
+                    backToTopBtn.classList.remove('opacity-0', 'translate-y-4');
+                    backToTopBtn.classList.add('opacity-100', 'translate-y-0');
+                } else {
+                    backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
+                    backToTopBtn.classList.add('opacity-0', 'translate-y-4');
+                }
+            };
+
+            // Hantera klick på "Tillbaka till toppen"-knappen
+            if (backToTopBtn) {
+                backToTopBtn.addEventListener('click', () => {
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+                // Lägg till event listeners
+                window.addEventListener('scroll', toggleVisibility);
+                window.addEventListener('load', toggleVisibility); // Kontrollera vid laddning om sidan är skrollad
+            }
+
+            console.log("Portfolio website initialized successfully.");
+        });
+    </script>
+</body>
+</html>
